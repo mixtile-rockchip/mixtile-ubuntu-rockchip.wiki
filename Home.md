@@ -1,0 +1,19 @@
+Welcome to the mixtile-ubuntu-rockchip wiki!
+
+欢迎使用本构建指南！本 Wiki 分为 **环境配置** 和 **构建命令** 两部分，帮助你从环境准备到实际构建操作快速上手。
+
+## 目录
+- [环境配置](#环境配置)
+- [构建命令](#构建命令)
+
+
+### 环境配置
+包含 Docker 环境和实体机环境的准备、依赖安装及基础配置，确保构建环境可用。推荐使用 docker 构建
+- [Docker 环境配置](environment/docker)
+- [实体机环境配置](environment/physical)
+
+
+### 构建命令  
+- [Building Mixtile Blade 3](https://github.com/mixtile-rockchip/ubuntu-rockchip/wiki/Building-Mixtile-Blade-3)
+- [Building Mixtile Core3588E](commands/custom)
+
