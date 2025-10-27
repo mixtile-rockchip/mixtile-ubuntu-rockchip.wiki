@@ -14,6 +14,6 @@ Welcome to the mixtile-ubuntu-rockchip wiki!
 
 
 ### 构建命令  
-- [Building Mixtile Blade 3](https://github.com/mixtile-rockchip/ubuntu-rockchip/wiki/Building-Mixtile-Blade-3)
-- [Building Mixtile Core3588E](commands/custom)
+- [Building Mixtile Blade 3](https://github.com/mixtile-rockchip/mixtile-ubuntu-rockchip/wiki/Building-Mixtile-Blade-3)
+- [Building Mixtile Core3588E](https://github.com/mixtile-rockchip/mixtile-ubuntu-rockchip/wiki/Building-Mixtile-Core3588E)
 
