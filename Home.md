@@ -10,7 +10,7 @@ Welcome to the mixtile-ubuntu-rockchip wiki!
 ### 环境配置
 包含 Docker 环境和实体机环境的准备、依赖安装及基础配置，确保构建环境可用。推荐使用 docker 构建
 - [Docker 环境配置](https://github.com/mixtile-rockchip/mixtile-ubuntu-rockchip/wiki/Rockchip-Ubuntu-%E7%BC%96%E8%AF%91%E7%8E%AF%E5%A2%83-Docker-%E9%85%8D%E7%BD%AE%E6%8C%87%E5%8D%97)
-- [实体机环境配置](environment/physical)
+- [实体机环境配置](https://github.com/mixtile-rockchip/mixtile-ubuntu-rockchip/wiki/%E5%AE%9E%E4%BD%93%E6%9C%BA%E7%8E%AF%E5%A2%83%E9%85%8D%E7%BD%AE)
 
 
 ### 构建命令  
