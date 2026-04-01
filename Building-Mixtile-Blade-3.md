@@ -65,7 +65,7 @@ ubuntu-24.04-preinstalled-desktop-arm64-mixtile-blade3-rockchip-format.img.xz: t
 
 For flashing released images, use the central [Flashing Images](https://github.com/mixtile-rockchip/mixtile-ubuntu-rockchip/wiki/Flashing-Images) wiki page.
 
-If Blade 3 needs a board-specific cable, port, or switch sequence in your setup, follow the hardware instructions for your device and then return to the standard flashing workflow above.
+For Blade 3, connect the Type-C port near HDMI and set position 4 of the four-position DIP switch to `ON` to enter MaskROM mode before flashing.
 
 ## Boot the System
 

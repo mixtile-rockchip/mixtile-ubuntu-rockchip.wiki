@@ -65,4 +65,4 @@ ubuntu-24.04-preinstalled-desktop-arm64-mixtile-core3588e-rockchip-format.img.xz
 
 For flashing released images, use the central [Flashing Images](https://github.com/mixtile-rockchip/mixtile-ubuntu-rockchip/wiki/Flashing-Images) wiki page.
 
-If Core3588E needs a board-specific cable, port, or boot-mode sequence in your setup, follow the hardware instructions for your device and then return to the standard flashing workflow above.
+For Core3588E, short `FCREC` and `GND`, then power on the board to enter MaskROM mode before flashing.
