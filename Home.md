@@ -5,6 +5,7 @@ This guide helps you get started quickly with building Mixtile Ubuntu images. Th
 ## Table of Contents
 - Environment Setup
 - Build Commands
+- Flashing Images
 
 
 ### Environment Setup
@@ -17,3 +18,5 @@ Covers preparation for both Docker and physical machine environments, installing
 - [Building Mixtile Blade 3](https://github.com/mixtile-rockchip/mixtile-ubuntu-rockchip/wiki/Building-Mixtile-Blade-3)
 - [Building Mixtile Core3588E](https://github.com/mixtile-rockchip/mixtile-ubuntu-rockchip/wiki/Building-Mixtile-Core3588E)
 
+### Flashing Images
+- [Flashing Images](https://github.com/mixtile-rockchip/mixtile-ubuntu-rockchip/wiki/Flashing-Images)
