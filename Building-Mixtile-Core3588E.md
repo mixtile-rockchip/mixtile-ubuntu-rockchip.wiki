@@ -3,8 +3,8 @@
 1. To checkout the source and build:
 
 ```
-git clone https://github.com/mixtile-rockchip/ubuntu-rockchip.git
-cd ubuntu-rockchip
+git clone https://github.com/mixtile-rockchip/mixtile-ubuntu-rockchip.git
+cd mixtile-ubuntu-rockchip
 ```
 
 2. All Build

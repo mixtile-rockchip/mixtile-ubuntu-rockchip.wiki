@@ -30,5 +30,5 @@ The recommended flashing method is [rockchip-flash-tool](https://github.com/mixt
 
 ## Notes
 
-- Use the hardware MaskROM method for flashing. Do not rely on `adb reboot loader`.
+- Use the hardware MaskROM method for flashing.
 - If a board needs extra carrier-board or wiring detail in your setup, document that in the relevant board page and link back here for the general flashing flow.

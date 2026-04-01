@@ -139,9 +139,9 @@ docker build -t rockchip-ubuntu-env .
 ```
 
 - **Parameter Description**:
-        `-t rockchip-ubuntu-env`：Specify the image name, can be customized according to needs
+        `-t rockchip-ubuntu-env`: Specify the image name, can be customized according to needs
 
-- `.`：Indicates that the Dockerfile is located in the current directory
+- `.`: Indicates that the Dockerfile is located in the current directory
 
 **Build Instructions**: The first build requires downloading the base image and dependencies, which takes a long time (depends on network speed); if you need to rebuild, you can add the `--no-cache` parameter to ignore the cache.
 
@@ -161,17 +161,17 @@ docker run --privileged -it --rm \
 ```
 
 - **Explanation of Key Parameters**:
-        `--privileged`：Grants the container privileged mode, allowing access to host hardware devices
+        `--privileged`: Grants the container privileged mode, allowing access to host hardware devices
 
-- `-it`：Runs in interactive terminal mode, supporting command-line operations
+- `-it`: Runs in interactive terminal mode, supporting command-line operations
 
-- `--rm`：Automatically deletes the container after it exits, preventing residual temporary files (this parameter can be removed if the container is to be retained)
+- `--rm`: Automatically deletes the container after it exits, preventing residual temporary files (this parameter can be removed if the container is to be retained)
 
-- `-v $(pwd):/workspace`：Mount the current host directory to container `/workspace`, achieving two-way file synchronization
+- `-v $(pwd):/workspace`: Mount the current host directory to container `/workspace`, achieving two-way file synchronization
 
-- `-v /lib/modules:/lib/modules`：Share the host kernel modules to ensure driver compatibility
+- `-v /lib/modules:/lib/modules`: Share the host kernel modules to ensure driver compatibility
 
-- `-v /dev:/dev`：Mount the host device directory, supporting access to physical devices such as development boards and USB drives
+- `-v /dev:/dev`: Mount the host device directory, supporting access to physical devices such as development boards and USB drives
 
 ## 2. Container environment verification
 
@@ -200,7 +200,7 @@ qemu-system-arm --version
 
 - **Image Update**: When you need to update the toolchain version, simply re-execute the `docker build` command to generate a new image
 
-# 4、Precautions
+# IV. Precautions
 
 - The source code and image size are large, ensure the host machine has sufficient disk space >= 50GB
 
