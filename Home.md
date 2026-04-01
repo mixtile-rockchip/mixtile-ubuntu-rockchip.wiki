@@ -16,6 +16,7 @@ Covers preparation for both Docker and physical machine environments, installing
 
 ### Build Commands  
 - [Building Mixtile Blade 3](https://github.com/mixtile-rockchip/mixtile-ubuntu-rockchip/wiki/Building-Mixtile-Blade-3)
+- [Building Mixtile Edge 2](https://github.com/mixtile-rockchip/mixtile-ubuntu-rockchip/wiki/Building-Mixtile-Edge-2)
 - [Building Mixtile Core3588E](https://github.com/mixtile-rockchip/mixtile-ubuntu-rockchip/wiki/Building-Mixtile-Core3588E)
 
 ### Flashing Images
