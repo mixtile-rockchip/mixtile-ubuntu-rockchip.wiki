@@ -1,23 +1,25 @@
 Welcome to the mixtile-ubuntu-rockchip wiki!
 
-This guide helps you get started quickly with building Mixtile Ubuntu images. The Wiki is divided into Environment Setup and Build Commands, covering everything from preparing your environment to performing the build.
+This guide helps you get started quickly with Mixtile Ubuntu. The wiki is organized in the order you will usually use it: prepare the environment, build the image, then flash it to the board.
 
 ## Table of Contents
-- Environment Setup
-- Build Commands
-- Flashing Images
+- Environment
+- Build
+- Flash
 
 
-### Environment Setup
-Covers preparation for both Docker and physical machine environments, installing dependencies, and performing basic configuration to ensure your build environment is ready. Using Docker is recommended for building.
+### Environment
+Set up the build environment first. Docker is recommended, but a physical machine setup is also available.
 - [Docker Environment Setup](https://github.com/mixtile-rockchip/mixtile-ubuntu-rockchip/wiki/System-Requirements)
 - [Physical Machine Environment Setup](https://github.com/mixtile-rockchip/mixtile-ubuntu-rockchip/wiki/Physical-Machine-Environment-Setup)
 
 
-### Build Commands  
+### Build
+Build a board-specific image after the environment is ready.
 - [Building Mixtile Blade 3](https://github.com/mixtile-rockchip/mixtile-ubuntu-rockchip/wiki/Building-Mixtile-Blade-3)
 - [Building Mixtile Edge 2](https://github.com/mixtile-rockchip/mixtile-ubuntu-rockchip/wiki/Building-Mixtile-Edge-2)
 - [Building Mixtile Core3588E](https://github.com/mixtile-rockchip/mixtile-ubuntu-rockchip/wiki/Building-Mixtile-Core3588E)
 
-### Flashing Images
+### Flash
+Flash the built or released image to the target board.
 - [Flashing Images](https://github.com/mixtile-rockchip/mixtile-ubuntu-rockchip/wiki/Flashing-Images)
