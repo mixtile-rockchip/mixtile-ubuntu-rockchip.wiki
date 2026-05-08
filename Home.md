@@ -6,6 +6,7 @@ This guide helps you get started quickly with Mixtile Ubuntu. The wiki is organi
 - Environment
 - Build
 - Flash
+- Camera
 
 
 ### Environment
@@ -23,3 +24,8 @@ Build a board-specific image after the environment is ready.
 ### Flash
 Flash the built or released image to the target board.
 - [Flashing Images](https://github.com/mixtile-rockchip/mixtile-ubuntu-rockchip/wiki/Flashing-Images)
+
+
+### Camera
+Use supported GMSL camera modules on Core3588E.
+- [Using MAX9296 ISX031 GMSL Camera on Mixtile Core3588E V200](https://github.com/mixtile-rockchip/mixtile-ubuntu-rockchip/wiki/Using-MAX9296-ISX031-GMSL-Camera-on-Mixtile-Core3588E-V200)

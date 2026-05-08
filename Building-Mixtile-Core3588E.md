@@ -66,3 +66,8 @@ ubuntu-24.04-preinstalled-desktop-arm64-mixtile-core3588e-rockchip-format.img.xz
 For flashing released images, use the central [Flashing Images](https://github.com/mixtile-rockchip/mixtile-ubuntu-rockchip/wiki/Flashing-Images) wiki page.
 
 For Core3588E, short `FCREC` and `GND`, then power on the board to enter MaskROM mode before flashing.
+
+
+## Camera
+
+For MAX9296 ISX031 GMSL camera usage on Core3588E V200, see [Using MAX9296 ISX031 GMSL Camera on Mixtile Core3588E V200](https://github.com/mixtile-rockchip/mixtile-ubuntu-rockchip/wiki/Using-MAX9296-ISX031-GMSL-Camera-on-Mixtile-Core3588E-V200).
